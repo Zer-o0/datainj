@@ -1,0 +1,16 @@
+﻿k,skills,vacancies,salaries,old_med,new_med
+1,react,151,29,,170000.0
+1,jpa,124,23,,182700.0
+1,rest api,111,24,,159172.5
+1,ci/cd,105,24,,250000.0
+1,openshift,104,21,,240000.0
+2,java + react,142,23,,170000.0
+2,kotlin + kubernetes,119,16,,282500.0
+2,java + soap,114,27,,200000.0
+2,java + jpa,109,18,,177500.0
+2,git + kubernetes,103,28,,227500.0
+3,kafka + postgresql + rabbitmq,170,17,,275000.0
+3,postgresql + rabbitmq + spring framework,165,22,,246800.0
+3,kafka + spring boot + spring framework,145,18,,291450.0
+3,java + sql + ооп,138,26,,140250.0
+3,kafka + rabbitmq + spring framework,129,17,,300000.0
