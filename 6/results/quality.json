@@ -1,0 +1,18 @@
+{
+  "jobs": 6100,
+  "duplicate_keys": 0,
+  "hw3_paid": 859,
+  "paid": 1320,
+  "with_amount": 1323,
+  "empty_skills": 2012,
+  "foreign": 53,
+  "gross_true": 427,
+  "median": 200000.0,
+  "missing_key": 0,
+  "bad_date": 0,
+  "bad_skills": 0,
+  "bad_bounds": 0,
+  "no_conversion": 0,
+  "out_of_range": 3,
+  "bad_number": 0
+}

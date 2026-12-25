@@ -1,0 +1,250 @@
+{
+  "history": [
+    {
+      "committed_at_utc": "2026-12-25 17:49:35.469",
+      "snapshot_id": 5682801979517361602,
+      "parent_id": null,
+      "operation": "append",
+      "threshold": "30",
+      "total_rows": "119962"
+    },
+    {
+      "committed_at_utc": "2026-12-25 17:49:35.81",
+      "snapshot_id": 5809181460629022676,
+      "parent_id": 5682801979517361602,
+      "operation": "overwrite",
+      "threshold": "10",
+      "total_rows": "119962"
+    }
+  ],
+  "refs": [
+    {
+      "name": "hw3",
+      "type": "TAG",
+      "snapshot_id": 5682801979517361602
+    },
+    {
+      "name": "main",
+      "type": "BRANCH",
+      "snapshot_id": 5809181460629022676
+    }
+  ],
+  "versions": [
+    {
+      "k": 1,
+      "stacks": 1069,
+      "occurrences": 27086,
+      "published_30": 42,
+      "published_10": 87,
+      "added": 45,
+      "changed": 0,
+      "errors": 0
+    },
+    {
+      "k": 2,
+      "stacks": 15755,
+      "occurrences": 104741,
+      "published_30": 199,
+      "published_10": 538,
+      "added": 339,
+      "changed": 0,
+      "errors": 0
+    },
+    {
+      "k": 3,
+      "stacks": 103138,
+      "occurrences": 323377,
+      "published_30": 506,
+      "published_10": 1329,
+      "added": 823,
+      "changed": 0,
+      "errors": 0
+    }
+  ],
+  "new_medians": [
+    {
+      "k": 1,
+      "skills": "react",
+      "vacancies": 151,
+      "salaries": 29,
+      "old_med": null,
+      "new_med": 170000.0
+    },
+    {
+      "k": 1,
+      "skills": "jpa",
+      "vacancies": 124,
+      "salaries": 23,
+      "old_med": null,
+      "new_med": 182700.0
+    },
+    {
+      "k": 1,
+      "skills": "rest api",
+      "vacancies": 111,
+      "salaries": 24,
+      "old_med": null,
+      "new_med": 159172.5
+    },
+    {
+      "k": 1,
+      "skills": "ci/cd",
+      "vacancies": 105,
+      "salaries": 24,
+      "old_med": null,
+      "new_med": 250000.0
+    },
+    {
+      "k": 1,
+      "skills": "openshift",
+      "vacancies": 104,
+      "salaries": 21,
+      "old_med": null,
+      "new_med": 240000.0
+    },
+    {
+      "k": 2,
+      "skills": "java + react",
+      "vacancies": 142,
+      "salaries": 23,
+      "old_med": null,
+      "new_med": 170000.0
+    },
+    {
+      "k": 2,
+      "skills": "kotlin + kubernetes",
+      "vacancies": 119,
+      "salaries": 16,
+      "old_med": null,
+      "new_med": 282500.0
+    },
+    {
+      "k": 2,
+      "skills": "java + soap",
+      "vacancies": 114,
+      "salaries": 27,
+      "old_med": null,
+      "new_med": 200000.0
+    },
+    {
+      "k": 2,
+      "skills": "java + jpa",
+      "vacancies": 109,
+      "salaries": 18,
+      "old_med": null,
+      "new_med": 177500.0
+    },
+    {
+      "k": 2,
+      "skills": "git + kubernetes",
+      "vacancies": 103,
+      "salaries": 28,
+      "old_med": null,
+      "new_med": 227500.0
+    },
+    {
+      "k": 3,
+      "skills": "kafka + postgresql + rabbitmq",
+      "vacancies": 170,
+      "salaries": 17,
+      "old_med": null,
+      "new_med": 275000.0
+    },
+    {
+      "k": 3,
+      "skills": "postgresql + rabbitmq + spring framework",
+      "vacancies": 165,
+      "salaries": 22,
+      "old_med": null,
+      "new_med": 246800.0
+    },
+    {
+      "k": 3,
+      "skills": "kafka + spring boot + spring framework",
+      "vacancies": 145,
+      "salaries": 18,
+      "old_med": null,
+      "new_med": 291450.0
+    },
+    {
+      "k": 3,
+      "skills": "java + sql + ооп",
+      "vacancies": 138,
+      "salaries": 26,
+      "old_med": null,
+      "new_med": 140250.0
+    },
+    {
+      "k": 3,
+      "skills": "kafka + rabbitmq + spring framework",
+      "vacancies": 129,
+      "salaries": 17,
+      "old_med": null,
+      "new_med": 300000.0
+    }
+  ],
+  "months": [
+    {
+      "month": "2023-12",
+      "jobs": 300,
+      "paid": 64
+    },
+    {
+      "month": "2024-01",
+      "jobs": 352,
+      "paid": 78
+    },
+    {
+      "month": "2024-02",
+      "jobs": 634,
+      "paid": 165
+    },
+    {
+      "month": "2024-03",
+      "jobs": 932,
+      "paid": 193
+    },
+    {
+      "month": "2024-04",
+      "jobs": 255,
+      "paid": 47
+    },
+    {
+      "month": "2024-05",
+      "jobs": 366,
+      "paid": 108
+    },
+    {
+      "month": "2024-06",
+      "jobs": 262,
+      "paid": 55
+    },
+    {
+      "month": "2024-07",
+      "jobs": 670,
+      "paid": 143
+    },
+    {
+      "month": "2024-08",
+      "jobs": 1474,
+      "paid": 265
+    },
+    {
+      "month": "2024-09",
+      "jobs": 855,
+      "paid": 202
+    }
+  ],
+  "diagnostic": [
+    {
+      "old_paid": 65,
+      "new_paid": 233,
+      "below": 2,
+      "at_median": 145,
+      "above": 86,
+      "employers": 1,
+      "areas": 28,
+      "same_range": 145
+    }
+  ]
+}
