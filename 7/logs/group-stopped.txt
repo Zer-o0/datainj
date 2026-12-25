@@ -1,0 +1,3 @@
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+java-decision-v1 vacancies       0          75              150             75              rdkafka-c86be858-f923-436a-b2b1-04cbd93bd6fa /172.27.0.1     rdkafka

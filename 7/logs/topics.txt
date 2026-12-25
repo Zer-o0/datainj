@@ -1,0 +1,4 @@
+﻿Topic: answers	TopicId: bnTrcao9QNeRATR75NdEfA	PartitionCount: 1	ReplicationFactor: 1	Configs: cleanup.policy=delete,retention.ms=604800000
+	Topic: answers	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
+Topic: vacancies	TopicId: xemIEe4jTwGeEARhhN0pWw	PartitionCount: 1	ReplicationFactor: 1	Configs: cleanup.policy=delete,retention.ms=604800000
+	Topic: vacancies	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:

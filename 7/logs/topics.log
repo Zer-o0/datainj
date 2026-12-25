@@ -1,0 +1,2 @@
+﻿{"time": "2026-12-25T18:14:32.823+00:00", "topic": "vacancies", "partitions": 1, "replication_factor": 1, "retention_days": 7}
+{"time": "2026-12-25T18:14:32.823+00:00", "topic": "answers", "partitions": 1, "replication_factor": 1, "retention_days": 7}

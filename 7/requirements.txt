@@ -1,0 +1,7 @@
+confluent-kafka==2.10.1
+jsonschema==4.24.0
+rfc3339-validator==0.1.4
+requests==2.34.2
+pyiceberg[sql-sqlite,pyarrow]==0.10.0
+pyarrow==20.0.0
+fastavro==1.12.1

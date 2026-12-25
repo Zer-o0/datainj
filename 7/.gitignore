@@ -1,0 +1,16 @@
+.venv/
+runtime/
+__pycache__/
+data/
+.env
+*.pyc
+tmp/
+*.pdf.tmp
+*.db*
+*.gguf
+*.parquet
+logs/*.err
+!logs/producer.err
+!logs/decision-1.err
+report_build.py
+page-*.png

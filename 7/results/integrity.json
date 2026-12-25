@@ -1,0 +1,35 @@
+{
+  "input_rows": 150,
+  "kafka_vacancies": 150,
+  "kafka_answers": 150,
+  "iceberg_rows": 150,
+  "unique_ids": 150,
+  "duplicates": 0,
+  "missing": [],
+  "extra": [],
+  "columns": [
+    "vacancy_id",
+    "grade",
+    "work_format",
+    "model",
+    "answered_at"
+  ],
+  "snapshots": 30,
+  "current": 7805174681260368958,
+  "silver_snapshot": 1378551450523832301,
+  "grades": {
+    "middle": 107,
+    "senior": 25,
+    "lead": 10,
+    "junior": 8
+  },
+  "formats": {
+    "удалённо": 63,
+    "офис": 10,
+    "не указано": 39,
+    "гибрид": 38
+  },
+  "same_as_experiment": 20,
+  "csv_matches_kafka": true,
+  "iceberg_schema": "table {\n  1: vacancy_id: optional long\n  2: grade: optional string\n  3: work_format: optional string\n  4: model: optional string\n  5: answered_at: optional string\n}"
+}

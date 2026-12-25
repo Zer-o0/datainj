@@ -1,0 +1,1 @@
+%4|1798222702.240|GETPID|rdkafka#producer-2| [thrd:main]: Failed to acquire transactional PID from broker TxnCoordinator/1: Broker: Not coordinator: retrying

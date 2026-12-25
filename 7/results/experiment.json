@@ -1,0 +1,10 @@
+{
+  "n": 20,
+  "changed": 6,
+  "whole_correct": 16,
+  "whole_ms": 9231.206,
+  "split_correct": 12,
+  "split_ms": 17194.483,
+  "ratio": 1.863,
+  "use_chunks": false
+}

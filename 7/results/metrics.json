@@ -1,0 +1,40 @@
+{
+  "start": "2026-12-25T18:18:21.312000+00:00",
+  "stopped": "2026-12-25T18:19:27.950000+00:00",
+  "resumed": "2026-12-25T18:21:27.949000+00:00",
+  "last_write": "2026-12-25T18:22:20.167000+00:00",
+  "before": {
+    "time": "2026-12-25T18:19:27.837+00:00",
+    "event": "commit",
+    "vacancy_id": 103898422,
+    "input_offset": 74,
+    "answer_offset": 148,
+    "next_offset": 75,
+    "grade": "lead",
+    "work_format": "не указано",
+    "calls": 2,
+    "elapsed_ms": 682.248
+  },
+  "after": {
+    "time": "2026-12-25T18:21:29.555+00:00",
+    "event": "commit",
+    "vacancy_id": 103868081,
+    "input_offset": 75,
+    "answer_offset": 150,
+    "next_offset": 76,
+    "grade": "junior",
+    "work_format": "офис",
+    "calls": 2,
+    "elapsed_ms": 703.597
+  },
+  "pause_s": 120.0,
+  "active_s": 118.691,
+  "decision_per_min": 75.827,
+  "total_s": 240.375,
+  "including_pause_per_min": 37.441,
+  "processing_s": 116.141,
+  "calls": 300,
+  "initial_lag": 150,
+  "final_lag": 0,
+  "maximum_waiting_for_sink": 5
+}

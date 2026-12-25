@@ -1,0 +1,21 @@
+﻿{"vacancy_id": 107222006, "chars": 4516, "expected": "гибрид", "whole": "гибрид", "whole_ms": 271.483, "split": "гибрид", "split_ms": 611.092, "chunks": "гибрид | гибрид | гибрид | гибрид | офис", "changed": 0}
+{"vacancy_id": 107256703, "chars": 4056, "expected": "не указано", "split": "гибрид", "split_ms": 516.698, "chunks": "гибрид | гибрид | гибрид | гибрид", "whole": "гибрид", "whole_ms": 1186.688, "changed": 0}
+{"vacancy_id": 106729594, "chars": 3431, "expected": "удалённо", "whole": "удалённо", "whole_ms": 245.671, "split": "гибрид", "split_ms": 519.314, "chunks": "гибрид | гибрид | гибрид | гибрид", "changed": 1}
+{"vacancy_id": 106121883, "chars": 3377, "expected": "удалённо", "split": "удалённо", "split_ms": 504.987, "chunks": "гибрид | удалённо | гибрид | гибрид", "whole": "удалённо", "whole_ms": 234.278, "changed": 0}
+{"vacancy_id": 98004539, "chars": 3347, "expected": "удалённо", "whole": "удалённо", "whole_ms": 245.485, "split": "гибрид", "split_ms": 391.22, "chunks": "гибрид | гибрид | гибрид", "changed": 1}
+{"vacancy_id": 107193475, "chars": 3319, "expected": "не указано", "split": "гибрид", "split_ms": 403.731, "chunks": "гибрид | гибрид | офис", "whole": "гибрид", "whole_ms": 207.938, "changed": 0}
+{"vacancy_id": 106618550, "chars": 3182, "expected": "не указано", "whole": "гибрид", "whole_ms": 237.619, "split": "гибрид", "split_ms": 404.943, "chunks": "гибрид | офис | гибрид", "changed": 0}
+{"vacancy_id": 107200533, "chars": 3092, "expected": "гибрид", "split": "гибрид", "split_ms": 410.602, "chunks": "гибрид | гибрид | гибрид", "whole": "гибрид", "whole_ms": 200.934, "changed": 0}
+{"vacancy_id": 106104222, "chars": 3068, "expected": "удалённо", "whole": "удалённо", "whole_ms": 241.734, "split": "гибрид", "split_ms": 425.284, "chunks": "гибрид | гибрид | гибрид", "changed": 1}
+{"vacancy_id": 91292490, "chars": 3012, "expected": "офис", "split": "гибрид", "split_ms": 406.73, "chunks": "офис | гибрид | гибрид", "whole": "офис", "whole_ms": 212.899, "changed": 1}
+{"vacancy_id": 106552857, "chars": 3003, "expected": "удалённо", "whole": "гибрид", "whole_ms": 206.625, "split": "гибрид", "split_ms": 416.104, "chunks": "гибрид | гибрид | гибрид", "changed": 0}
+{"vacancy_id": 106732794, "chars": 2975, "expected": "офис", "split": "удалённо", "split_ms": 419.237, "chunks": "удалённо | гибрид | офис", "whole": "гибрид", "whole_ms": 198.005, "changed": 1}
+{"vacancy_id": 107135916, "chars": 2968, "expected": "гибрид", "whole": "гибрид", "whole_ms": 201.836, "split": "гибрид", "split_ms": 398.155, "chunks": "офис | гибрид | гибрид", "changed": 0}
+{"vacancy_id": 91292543, "chars": 2861, "expected": "офис", "split": "гибрид", "split_ms": 394.2, "chunks": "офис | гибрид | гибрид", "whole": "офис", "whole_ms": 211.382, "changed": 1}
+{"vacancy_id": 107155256, "chars": 2842, "expected": "не указано", "whole": "гибрид", "whole_ms": 204.855, "split": "гибрид", "split_ms": 1062.806, "chunks": "гибрид | офис | гибрид", "changed": 0}
+{"vacancy_id": 107207472, "chars": 2804, "expected": "удалённо", "split": "удалённо", "split_ms": 426.572, "chunks": "удалённо | гибрид | гибрид", "whole": "удалённо", "whole_ms": 217.403, "changed": 0}
+{"vacancy_id": 107262505, "chars": 2787, "expected": "гибрид", "whole": "гибрид", "whole_ms": 219.696, "split": "гибрид", "split_ms": 388.884, "chunks": "гибрид | гибрид | гибрид", "changed": 0}
+{"vacancy_id": 106108113, "chars": 2658, "expected": "удалённо", "split": "гибрид", "split_ms": 378.713, "chunks": "гибрид | гибрид | гибрид", "whole": "удалённо", "whole_ms": 197.039, "changed": 1}
+{"vacancy_id": 106950997, "chars": 2658, "expected": "не указано", "whole": "гибрид", "whole_ms": 194.301, "split": "удалённо", "split_ms": 360.239, "chunks": "удалённо | гибрид | гибрид", "changed": 1}
+{"vacancy_id": 106387648, "chars": 2654, "expected": "удалённо", "split": "гибрид", "split_ms": 345.134, "chunks": "гибрид | гибрид | гибрид", "whole": "гибрид", "whole_ms": 195.939, "changed": 0}
+{'n': 20, 'changed': 8, 'whole_correct': 12, 'whole_ms': 5331.81, 'split_correct': 6, 'split_ms': 9184.645, 'ratio': 1.723, 'use_chunks': False}
